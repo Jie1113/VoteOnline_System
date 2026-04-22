@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>線上投票系統</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>線上投票系統</h1>
+            <p>請選擇您要投票的項目（可複選）</p>
+        </header>
+
+        <main>
+            <!-- 錯誤訊息顯示區域 -->
+            <div id="error-message" class="error-message hidden"></div>
+
+            <!-- 成功訊息顯示區域 -->
+            <div id="success-message" class="success-message hidden"></div>
+
+            <!-- 投票表單 -->
+            <form id="vote-form">
+                <!-- 投票項目列表容器 -->
+                <div id="vote-items-container" class="vote-items-container">
+                    <p class="loading">載入中...</p>
+                </div>
+
+                <!-- 提交按鈕 -->
+                <div class="form-actions">
+                    <button type="submit" id="submit-button" class="submit-button">提交投票</button>
+                </div>
+            </form>
+        </main>
+
+        <footer>
+            <p>© 線上投票系統</p>
+            <p><a href="admin.html" style="color: #667eea; text-decoration: none; font-size: 0.9rem;">進入後台管理</a></p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

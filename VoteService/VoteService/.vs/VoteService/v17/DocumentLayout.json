@@ -1,0 +1,221 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\a0988\\OneDrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\VoteService\\VoteService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA18A7DE-FE6A-4A0D-BA58-5766617FDA25}|VoteService.csproj|c:\\users\\a0988\\onedrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\voteservice\\voteservice\\repositories\\voteitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA18A7DE-FE6A-4A0D-BA58-5766617FDA25}|VoteService.csproj|solutionrelative:repositories\\voteitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA18A7DE-FE6A-4A0D-BA58-5766617FDA25}|VoteService.csproj|c:\\users\\a0988\\onedrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\voteservice\\voteservice\\controllers\\voteitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA18A7DE-FE6A-4A0D-BA58-5766617FDA25}|VoteService.csproj|solutionrelative:controllers\\voteitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA18A7DE-FE6A-4A0D-BA58-5766617FDA25}|VoteService.csproj|c:\\users\\a0988\\onedrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\voteservice\\voteservice\\controllers\\votescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA18A7DE-FE6A-4A0D-BA58-5766617FDA25}|VoteService.csproj|solutionrelative:controllers\\votescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA18A7DE-FE6A-4A0D-BA58-5766617FDA25}|VoteService.csproj|c:\\users\\a0988\\onedrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\voteservice\\voteservice\\repositories\\ivoteitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA18A7DE-FE6A-4A0D-BA58-5766617FDA25}|VoteService.csproj|solutionrelative:repositories\\ivoteitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA18A7DE-FE6A-4A0D-BA58-5766617FDA25}|VoteService.csproj|c:\\users\\a0988\\onedrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\voteservice\\voteservice\\services\\ivotingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA18A7DE-FE6A-4A0D-BA58-5766617FDA25}|VoteService.csproj|solutionrelative:services\\ivotingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA18A7DE-FE6A-4A0D-BA58-5766617FDA25}|VoteService.csproj|c:\\users\\a0988\\onedrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\voteservice\\voteservice\\services\\votingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA18A7DE-FE6A-4A0D-BA58-5766617FDA25}|VoteService.csproj|solutionrelative:services\\votingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA18A7DE-FE6A-4A0D-BA58-5766617FDA25}|VoteService.csproj|c:\\users\\a0988\\onedrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\voteservice\\voteservice\\models\\voteitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA18A7DE-FE6A-4A0D-BA58-5766617FDA25}|VoteService.csproj|solutionrelative:models\\voteitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA18A7DE-FE6A-4A0D-BA58-5766617FDA25}|VoteService.csproj|c:\\users\\a0988\\onedrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\voteservice\\voteservice\\data\\votingcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA18A7DE-FE6A-4A0D-BA58-5766617FDA25}|VoteService.csproj|solutionrelative:data\\votingcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA18A7DE-FE6A-4A0D-BA58-5766617FDA25}|VoteService.csproj|c:\\users\\a0988\\onedrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\voteservice\\voteservice\\models\\voteitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA18A7DE-FE6A-4A0D-BA58-5766617FDA25}|VoteService.csproj|solutionrelative:models\\voteitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA18A7DE-FE6A-4A0D-BA58-5766617FDA25}|VoteService.csproj|c:\\users\\a0988\\onedrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\voteservice\\voteservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA18A7DE-FE6A-4A0D-BA58-5766617FDA25}|VoteService.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA18A7DE-FE6A-4A0D-BA58-5766617FDA25}|VoteService.csproj|c:\\users\\a0988\\onedrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\voteservice\\voteservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CA18A7DE-FE6A-4A0D-BA58-5766617FDA25}|VoteService.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA18A7DE-FE6A-4A0D-BA58-5766617FDA25}|VoteService.csproj|c:\\users\\a0988\\onedrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\voteservice\\voteservice\\voteservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CA18A7DE-FE6A-4A0D-BA58-5766617FDA25}|VoteService.csproj|solutionrelative:voteservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VoteItemsController.cs",
+              "DocumentMoniker": "C:\\Users\\a0988\\OneDrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\VoteService\\VoteService\\Controllers\\VoteItemsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\VoteItemsController.cs",
+              "ToolTip": "C:\\Users\\a0988\\OneDrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\VoteService\\VoteService\\Controllers\\VoteItemsController.cs",
+              "RelativeToolTip": "Controllers\\VoteItemsController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwBkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T15:26:27.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IVotingService.cs",
+              "DocumentMoniker": "C:\\Users\\a0988\\OneDrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\VoteService\\VoteService\\Services\\IVotingService.cs",
+              "RelativeDocumentMoniker": "Services\\IVotingService.cs",
+              "ToolTip": "C:\\Users\\a0988\\OneDrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\VoteService\\VoteService\\Services\\IVotingService.cs",
+              "RelativeToolTip": "Services\\IVotingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T16:31:18.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VoteItemRepository.cs",
+              "DocumentMoniker": "C:\\Users\\a0988\\OneDrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\VoteService\\VoteService\\Repositories\\VoteItemRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\VoteItemRepository.cs",
+              "ToolTip": "C:\\Users\\a0988\\OneDrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\VoteService\\VoteService\\Repositories\\VoteItemRepository.cs",
+              "RelativeToolTip": "Repositories\\VoteItemRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T16:34:06.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IVoteItemRepository.cs",
+              "DocumentMoniker": "C:\\Users\\a0988\\OneDrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\VoteService\\VoteService\\Repositories\\IVoteItemRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IVoteItemRepository.cs",
+              "ToolTip": "C:\\Users\\a0988\\OneDrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\VoteService\\VoteService\\Repositories\\IVoteItemRepository.cs",
+              "RelativeToolTip": "Repositories\\IVoteItemRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwAkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T16:33:44.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VotesController.cs",
+              "DocumentMoniker": "C:\\Users\\a0988\\OneDrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\VoteService\\VoteService\\Controllers\\VotesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\VotesController.cs",
+              "ToolTip": "C:\\Users\\a0988\\OneDrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\VoteService\\VoteService\\Controllers\\VotesController.cs",
+              "RelativeToolTip": "Controllers\\VotesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T16:28:48.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VotingService.cs",
+              "DocumentMoniker": "C:\\Users\\a0988\\OneDrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\VoteService\\VoteService\\Services\\VotingService.cs",
+              "RelativeDocumentMoniker": "Services\\VotingService.cs",
+              "ToolTip": "C:\\Users\\a0988\\OneDrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\VoteService\\VoteService\\Services\\VotingService.cs",
+              "RelativeToolTip": "Services\\VotingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T16:32:27.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VoteItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\a0988\\OneDrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\VoteService\\VoteService\\Models\\VoteItemDto.cs",
+              "RelativeDocumentMoniker": "Models\\VoteItemDto.cs",
+              "ToolTip": "C:\\Users\\a0988\\OneDrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\VoteService\\VoteService\\Models\\VoteItemDto.cs",
+              "RelativeToolTip": "Models\\VoteItemDto.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA5wCUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T16:36:52.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VotingContext.cs",
+              "DocumentMoniker": "C:\\Users\\a0988\\OneDrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\VoteService\\VoteService\\Data\\VotingContext.cs",
+              "RelativeDocumentMoniker": "Data\\VotingContext.cs",
+              "ToolTip": "C:\\Users\\a0988\\OneDrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\VoteService\\VoteService\\Data\\VotingContext.cs",
+              "RelativeToolTip": "Data\\VotingContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T16:34:47.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "VoteItem.cs",
+              "DocumentMoniker": "C:\\Users\\a0988\\OneDrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\VoteService\\VoteService\\Models\\VoteItem.cs",
+              "RelativeDocumentMoniker": "Models\\VoteItem.cs",
+              "ToolTip": "C:\\Users\\a0988\\OneDrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\VoteService\\VoteService\\Models\\VoteItem.cs",
+              "RelativeToolTip": "Models\\VoteItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T16:25:57.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\a0988\\OneDrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\VoteService\\VoteService\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\a0988\\OneDrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\VoteService\\VoteService\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T16:44:45.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\a0988\\OneDrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\VoteService\\VoteService\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\a0988\\OneDrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\VoteService\\VoteService\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-20T16:47:08.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "VoteService.csproj",
+              "DocumentMoniker": "C:\\Users\\a0988\\OneDrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\VoteService\\VoteService\\VoteService.csproj",
+              "RelativeDocumentMoniker": "VoteService.csproj",
+              "ToolTip": "C:\\Users\\a0988\\OneDrive\\\u684C\u9762\\\u7DDA\u4E0A\u6295\u7968\u7CFB\u7D71\\VoteService\\VoteService\\VoteService.csproj",
+              "RelativeToolTip": "VoteService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-20T16:33:10.928Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
